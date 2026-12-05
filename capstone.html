@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FoodCart - Delicious Food Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. TOP NAVIGATION BAR -->
+    <header class="navbar">
+        <div class="logo">FoodCart</div>
+        
+        <div class="search-box">
+            <input type="text" placeholder="Search burgers, pizza...">
+            <button>Search</button>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#menu">Menu</a>
+            <a href="#deals">Deals</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- 2. HERO BANNER -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Discover Your <br><span>Perfect Meal</span></h1>
+            <p>Order fresh, hot meals and exciting combos delivered fast.</p>
+            <button class="btn-primary">Order Now</button>
+        </div>
+    </section>
+
+    <!-- 3. SHOP BY CATEGORY -->
+    <section id="categories" class="section">
+        <h2>Order By Category</h2>
+        <div class="row">
+            <div class="category-card">🍔<br><b>Burgers</b></div>
+            <div class="category-card">🍕<br><b>Pizza</b></div>
+            <div class="category-card">🍜<br><b>Noodles</b></div>
+            <div class="category-card">🍰<br><b>Desserts</b></div>
+        </div>
+    </section>
+
+    <!-- 4. MENU SECTION (SIDEBAR + FOOD CARDS) -->
+    <section id="menu" class="menu-container">
+        <!-- Left Filter Box -->
+        <aside class="sidebar">
+            <h3>Filters</h3>
+            <label><input type="checkbox"> Burgers</label><br>
+            <label><input type="checkbox"> Pizza</label><br>
+            <label><input type="checkbox"> Noodles</label><br>
+            <label><input type="checkbox"> Desserts</label><br><br>
+
+            <h3>Price Range</h3>
+            <select>
+                <option>All</option>
+                <option>Under ₹199</option>
+                <option>₹200 - ₹499</option>
+            </select>
+        </aside>
+
+        <!-- Right Food Grid -->
+        <div class="food-grid">
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Burger">
+                <h3>Cheese Burger</h3>
+                <p>₹199</p>
+                <button class="btn-primary">Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400" alt="Pizza">
+                <h3>Farmhouse Pizza</h3>
+                <p>₹349</p>
+                <button class="btn-primary">Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=400" alt="Noodles">
+                <h3>Hakka Noodles</h3>
+                <p>₹179</p>
+                <button class="btn-primary">Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=400" alt="Cake">
+                <h3>Chocolate Lava Cake</h3>
+                <p>₹149</p>
+                <button class="btn-primary">Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=400" alt="Double Burger">
+                <h3>Double Patty Burger</h3>
+                <p>₹259</p>
+                <button class="btn-primary">Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400" alt="Pepperoni Pizza">
+                <h3>Spicy Paneer Pizza</h3>
+                <p>₹399</p>
+                <button class="btn-primary">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FLASH SALE DEALS -->
+    <section id="deals" class="section">
+        <h2>🔥 Flash Sale Deals</h2>
+        <p>Grab these combos before they're gone!</p>
+        <div class="row">
+            <div class="deal-card">
+                <span class="badge">50% OFF</span>
+                <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=400" alt="Combo">
+                <h3>Burger + Fries Combo</h3>
+                <p><b>₹199</b> <del>₹399</del></p>
+                <button class="btn-primary">Grab Deal</button>
+            </div>
+
+            <div class="deal-card">
+                <span class="badge">30% OFF</span>
+                <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400" alt="Pizza Deal">
+                <h3>Family Pizza Feast</h3>
+                <p><b>₹499</b> <del>₹799</del></p>
+                <button class="btn-primary">Grab Deal</button>
+            </div>
+
+            <div class="deal-card">
+                <span class="badge">BUY 1 GET 1</span>
+                <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400" alt="Donuts">
+                <h3>Sweet Donut Box</h3>
+                <p><b>₹249</b> <del>₹498</del></p>
+                <button class="btn-primary">Grab Deal</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CUSTOMER REVIEWS -->
+    <section class="section">
+        <h2>⭐ Customer Reviews</h2>
+        <p>Trusted by 10,000+ Happy Foodies</p>
+        <div class="row">
+            <div class="review-card">
+                <h4>Nitin</h4>
+                <p>"Hot and fresh food with super fast delivery. The burgers are amazing!"</p>
+            </div>
+            <div class="review-card">
+                <h4>Mitali</h4>
+                <p>"Great combo discounts and delicious pizza. My favourite food website."</p>
+            </div>
+            <div class="review-card">
+                <h4>sidd5hartha</h4>
+                <p>"Excellent packaging and hygienic meals. Will order again soon!"</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. NEWSLETTER & FOOTER -->
+    <section class="newsletter">
+        <h2>Subscribe For Latest Food Offers</h2>
+        <input type="email" placeholder="Enter Your Email">
+        <button>Subscribe</button>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="row">
+            <div>
+                <h3 style="color: #d9534f;">FoodCart</h3>
+                <p>Your Complete Food Destination.</p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>support@foodcart.com<br>+91 9999999999</p>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <p>Facebook | Instagram | Twitter</p>
+            </div>
+        </div>
+        <p class="copyright">© 2026 FoodCart. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
